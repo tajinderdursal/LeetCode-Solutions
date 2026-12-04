@@ -1,9 +1,7 @@
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        if(s.size()==1){
-            return 1;
-        }
+       
         int low=0;
         int high=0;
        vector<int> hash(256, -1);
