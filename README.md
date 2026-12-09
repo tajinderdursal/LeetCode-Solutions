@@ -298,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/0735-asteroid-collision) |
+| [0901-online-stock-span](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [1021-remove-outermost-parentheses](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1441-build-an-array-with-stack-operations](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/1441-build-an-array-with-stack-operations) |
@@ -484,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/0155-min-stack) |
+| [0901-online-stock-span](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/0901-online-stock-span) |
 | [1472-design-browser-history](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
 |  |
@@ -492,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/0901-online-stock-span) |
 | [1472-design-browser-history](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/1472-design-browser-history) |
 ## Monotonic Stack
 |  |
@@ -501,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
+| [0901-online-stock-span](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/tajinderdursal/LeetCode-Solutions/tree/master/0907-sum-of-subarray-minimums) |
 ## Range Minimum/Maximum Query
 |  |
