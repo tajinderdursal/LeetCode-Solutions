@@ -1,0 +1,32 @@
+class Solution {
+public:
+    string removeKdigits(string num, int k) {
+      if(k == num.size()) return "0";
+      if(k == 0) return num;
+         vector<char> st;
+         for(int i=0;i<num.size();i++){
+            while(!st.empty()&&k>0&&st.back()>num[i]){
+                st.pop_back();
+                k--;
+            }
+            st.push_back(num[i]);
+         }
+         while(k>0){
+            st.pop_back();
+            k--;
+         }
+         string result="";
+         int i=0;
+         while(i<st.size()&&st[i]=='0'){
+            i++;
+         }
+         if(i==st.size()){
+            return "0";
+         }
+         for(int j=i;j<st.size();j++){
+            result+=st[j];
+         }
+
+        return result;
+    }
+};
